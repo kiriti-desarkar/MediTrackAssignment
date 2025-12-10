@@ -207,7 +207,9 @@ This is an educational project for Airtribe Java course. For questions or sugges
 
 This project is created for educational purposes as part of the Airtribe Java curriculum.
 
-## 👨‍💻 Author
+## 👨‍💻 Contributors
+
+Kiriti Desarkar
 
 Created as part of the Airtribe Java Assignment - MediTrack Project
 
